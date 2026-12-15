@@ -125,6 +125,8 @@ The raw lead records also show differences in conversion performance across indu
 
 ## 7. Opportunity Analysis: Key Findings
 
+<img width="1371" height="852" alt="image" src="https://github.com/user-attachments/assets/634dbde3-b828-4a7b-b104-983944d3133a" />
+
 The opportunity dataset contains 4,651 records.
 
 | Opportunity Metric | Count |
